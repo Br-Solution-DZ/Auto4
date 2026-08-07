@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#09110f">
+  <meta name="description" content="NOVA AUTO — showroom automobile premium à Blida. Véhicules sélectionnés, accompagnement, reprise et livraison partout en Algérie.">
+  <meta name="keywords" content="showroom automobile Blida, vente voiture Algérie, voiture neuve, voiture occasion, NOVA AUTO">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NOVA AUTO — L'automobile en toute confiance">
+  <meta property="og:description" content="Découvrez notre sélection de véhicules et commandez directement sur WhatsApp.">
+  <meta property="og:image" content="assets/images/hero-poster.jpg">
+  <meta property="og:locale" content="fr_DZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>NOVA AUTO | Showroom automobile à Blida</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/images/hero-poster.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "NOVA AUTO",
+    "image": "assets/images/hero-poster.jpg",
+    "telephone": "+213550000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Route de Chréa",
+      "addressLocality": "Blida",
+      "postalCode": "09000",
+      "addressCountry": "DZ"
+    },
+    "areaServed": "Algérie",
+    "priceRange": "4 000 000 DZD - 13 000 000 DZD",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "09:00",
+        "closes": "18:30"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Aller au contenu</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Icônes SVG intégrées : aucune dépendance externe -->
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M7 7h10v10"/>
+    </symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24">
+      <path d="m9 18 6-6-6-6"/>
+    </symbol>
+    <symbol id="icon-cart" viewBox="0 0 24 24">
+      <path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H6M10 21a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM19 21a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>
+    </symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24">
+      <path d="M18 6 6 18M6 6l12 12"/>
+    </symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24">
+      <path d="M5 12h14"/>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4 13 13 0 0 0 2.9.7 2 2 0 0 1 1.6 1.9Z"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>
+    </symbol>
+    <symbol id="icon-fuel" viewBox="0 0 24 24">
+      <path d="M4 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v17M3 21h12M6 7h6M14 8h2l3 3v7a2 2 0 0 0 4 0v-5l-2-2"/>
+    </symbol>
+    <symbol id="icon-gear" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6 1.7 1.7 0 0 0 10 3v-.2h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/>
+    </symbol>
+    <symbol id="icon-road" viewBox="0 0 24 24">
+      <path d="m8 3-3 18M16 3l3 18M12 3v4M12 11v4M12 19v2"/>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/>
+    </symbol>
+    <symbol id="icon-key" viewBox="0 0 24 24">
+      <circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l2 2M14 9l2 2"/>
+    </symbol>
+    <symbol id="icon-wallet" viewBox="0 0 24 24">
+      <path d="M20 7V5a2 2 0 0 0-2-2H5a3 3 0 0 0 0 6h15v11H5a3 3 0 0 1-3-3V6"/><path d="M16 13h4"/>
+    </symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24">
+      <path d="M10 17h4V5H2v12h3M14 9h4l4 4v4h-3M7.5 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM16.5 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/>
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.5 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.3-6.1-3.6-8.4Zm-8.3 18.2c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 1 1 8.5 4.7Zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1a8 8 0 0 1-2.3-1.4 8.8 8.8 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.5L9.3 7c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.2-.3-.4-.4-.7-.6Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="m12 2 3.1 6.3L22 9.3l-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1Z"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>
+    </symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24">
+      <path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v8h4v-8h3l1-4h-4V9c0-.7.3-1 1-1Z"/>
+    </symbol>
+    <symbol id="icon-tiktok" viewBox="0 0 24 24">
+      <path d="M15 3v12.5a5.5 5.5 0 1 1-4-5.3V14a2.5 2.5 0 1 0 1 2V3h3Zm0 0c.4 2.5 1.8 4 4 4.5V11c-2-.2-3.2-.9-4-1.8"/>
+    </symbol>
+  </svg>
+
+  <div class="announcement" role="status">
+    <div class="container announcement__inner">
+      <p>
+        <span class="announcement__spark" aria-hidden="true"></span>
+        <span data-i18n="announcement.delivery">Livraison disponible dans les 58 wilayas</span>
+      </p>
+      <div class="opening-badge" id="openingBadge">
+        <span class="opening-badge__dot" aria-hidden="true"></span>
+        <span id="openingText">Vérification…</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#accueil" aria-label="NOVA AUTO — Accueil">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 46 46"><path d="M8 33 18.8 10 25 23.2 30.4 10 39 33h-7.2l-2.1-5.6-4.5 10.1-6.4-13.2-4.1 8.7Z"/></svg>
+        </span>
+        <span class="brand__text">NOVA <strong>AUTO</strong></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link is-active" data-i18n="nav.home">Accueil</a>
+        <a href="#vehicules" class="nav-link" data-i18n="nav.vehicles">Véhicules</a>
+        <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="#galerie" class="nav-link" data-i18n="nav.gallery">Galerie</a>
+        <a href="#avis" class="nav-link" data-i18n="nav.reviews">Avis</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="language-switch" id="languageSwitch" type="button" aria-label="Passer en arabe">
+          <span class="language-switch__globe" aria-hidden="true">◎</span>
+          <span id="languageLabel">AR</span>
+        </button>
+        <button class="cart-trigger" id="cartTrigger" type="button" aria-controls="cartDrawer" aria-expanded="false">
+          <svg aria-hidden="true"><use href="#icon-cart"></use></svg>
+          <span class="cart-trigger__label" data-i18n="cart.short">Panier</span>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mobileMenu" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Navigation mobile" aria-hidden="true">
+      <div class="container mobile-menu__inner">
+        <a href="#accueil" data-i18n="nav.home">Accueil</a>
+        <a href="#vehicules" data-i18n="nav.vehicles">Véhicules</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#galerie" data-i18n="nav.gallery">Galerie</a>
+        <a href="#avis" data-i18n="nav.reviews">Avis</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a class="mobile-menu__whatsapp js-whatsapp" href="#" data-message="general">
+          <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span data-i18n="nav.whatsapp">Parler à un conseiller</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero__media" id="heroMedia">
+        <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-poster.jpg" aria-hidden="true">
+          <!-- Déposez votre vidéo hero-video.mp4 à la racine du site -->
+          <source src="hero-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="eyebrow hero__eyebrow hero-animate">
+            <span class="eyebrow__line"></span>
+            <span data-i18n="hero.eyebrow">Showroom automobile · Blida</span>
+          </div>
+          <h1 id="hero-title" class="hero-animate" data-i18n-html="hero.title">
+            La route commence par <em>un choix sûr.</em>
+          </h1>
+          <p class="hero__lead hero-animate" data-i18n="hero.description">
+            Des véhicules sélectionnés, un accompagnement transparent et une expérience pensée pour vous.
+          </p>
+          <div class="hero__actions hero-animate">
+            <a class="btn btn--accent" href="#vehicules">
+              <span data-i18n="hero.ctaStock">Découvrir le stock</span>
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
+            <a class="btn btn--glass js-whatsapp" href="#" data-message="general">
+              <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+              <span data-i18n="hero.ctaWhatsapp">Écrire sur WhatsApp</span>
+            </a>
+          </div>
+
+          <div class="hero__proof hero-animate" aria-label="Chiffres clés">
+            <div class="proof-item">
+              <strong><span class="counter" data-count="120">0</span><span>+</span></strong>
+              <span data-i18n="hero.statDelivered">véhicules livrés</span>
+            </div>
+            <div class="proof-item">
+              <strong>4.9<span>/5</span></strong>
+              <span data-i18n="hero.statRating">note clients</span>
+            </div>
+            <div class="proof-item">
+              <strong><span class="counter" data-count="58">0</span></strong>
+              <span data-i18n="hero.statWilayas">wilayas desservies</span>
+            </div>
+          </div>
+        </div>
+
+        <article class="hero-featured hero-animate" aria-label="Véhicule à la une">
+          <div class="hero-featured__top">
+            <span class="live-label"><i></i><span data-i18n="hero.featuredLabel">Arrivage signature</span></span>
+            <span class="hero-featured__year">2025</span>
+          </div>
+          <h2>NOVA Atlas Hybrid</h2>
+          <div class="hero-featured__specs">
+            <span data-i18n="product.zeroKm">0 km</span><span data-i18n="product.hybrid">Hybride</span><span data-i18n="product.automatic">Automatique</span>
+          </div>
+          <div class="hero-featured__bottom">
+            <div>
+              <small data-i18n="product.from">À partir de</small>
+              <strong>9 750 000 <small data-i18n="currency">DA</small></strong>
+            </div>
+            <a href="#vehicules" aria-label="Voir NOVA Atlas Hybrid">
+              <svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <a class="scroll-cue" href="#vehicules" aria-label="Faire défiler vers les véhicules">
+        <span data-i18n="hero.scroll">Explorer</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="trust-strip" aria-label="Nos engagements">
+      <div class="container trust-strip__inner">
+        <div class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-shield"></use></svg>
+          <span><strong data-i18n="trust.warrantyTitle">Garantie claire</strong><small data-i18n="trust.warrantyText">Jusqu'à 12 mois</small></span>
+        </div>
+        <div class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-key"></use></svg>
+          <span><strong data-i18n="trust.inspectedTitle">Véhicules contrôlés</strong><small data-i18n="trust.inspectedText">Plus de 80 points</small></span>
+        </div>
+        <div class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-wallet"></use></svg>
+          <span><strong data-i18n="trust.paymentTitle">Paiement sécurisé</strong><small data-i18n="trust.paymentText">Dossier transparent</small></span>
+        </div>
+        <div class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-truck"></use></svg>
+          <span><strong data-i18n="trust.deliveryTitle">Livraison nationale</strong><small data-i18n="trust.deliveryText">Dans les 58 wilayas</small></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section vehicles" id="vehicules" aria-labelledby="vehicles-title">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span><span data-i18n="vehicles.eyebrow">Collection disponible</span></p>
+            <h2 id="vehicles-title" data-i18n-html="vehicles.title">Votre prochaine voiture<br><em>est peut-être ici.</em></h2>
+          </div>
+          <p data-i18n="vehicles.description">Une sélection exigeante de véhicules récents, inspectés et prêts à prendre la route.</p>
+        </div>
+
+        <div class="catalog-toolbar reveal">
+          <div class="filter-list" id="filterList" role="group" aria-label="Filtrer les véhicules">
+            <button class="filter-button is-active" type="button" data-filter="all" data-i18n="filter.all">Tous</button>
+            <button class="filter-button" type="button" data-filter="suv" data-i18n="filter.suv">SUV</button>
+            <button class="filter-button" type="button" data-filter="sedan" data-i18n="filter.sedan">Berlines</button>
+            <button class="filter-button" type="button" data-filter="city" data-i18n="filter.city">Citadines</button>
+            <button class="filter-button" type="button" data-filter="electric" data-i18n="filter.electric">Électriques</button>
+            <button class="filter-button" type="button" data-filter="premium" data-i18n="filter.premium">Premium</button>
+          </div>
+          <div class="catalog-tools">
+            <label class="search-field">
+              <span class="sr-only" data-i18n="filter.searchLabel">Rechercher un véhicule</span>
+              <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+              <input id="vehicleSearch" type="search" autocomplete="off" data-i18n-placeholder="filter.searchPlaceholder" placeholder="Rechercher…">
+            </label>
+            <label class="sort-field">
+              <span class="sr-only" data-i18n="filter.sortLabel">Trier les véhicules</span>
+              <select id="vehicleSort" aria-label="Trier les véhicules">
+                <option value="featured" data-i18n="sort.featured">En vedette</option>
+                <option value="price-asc" data-i18n="sort.priceAsc">Prix croissant</option>
+                <option value="price-desc" data-i18n="sort.priceDesc">Prix décroissant</option>
+                <option value="newest" data-i18n="sort.newest">Plus récents</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="catalog-meta reveal">
+          <p id="resultsCount" aria-live="polite">6 véhicules disponibles</p>
+          <span><i aria-hidden="true"></i><span data-i18n="vehicles.updated">Stock mis à jour aujourd'hui</span></span>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <div class="catalog-empty" id="catalogEmpty" hidden>
+          <div class="catalog-empty__icon"><svg aria-hidden="true"><use href="#icon-search"></use></svg></div>
+          <h3 data-i18n="vehicles.emptyTitle">Aucun véhicule trouvé</h3>
+          <p data-i18n="vehicles.emptyText">Essayez une autre catégorie ou modifiez votre recherche.</p>
+          <button type="button" class="text-button" id="resetFilters" data-i18n="vehicles.reset">Réinitialiser les filtres</button>
+        </div>
+        <noscript>
+          <p class="noscript-message">Activez JavaScript pour afficher le catalogue et utiliser le panier.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading section-heading--light reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="services.eyebrow">Bien plus qu'une vente</span></p>
+          <h2 id="services-title" data-i18n-html="services.title">Un service complet,<br><em>du choix à la route.</em></h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-card__number">01</span>
+            <div class="service-card__icon"><svg aria-hidden="true"><use href="#icon-shield"></use></svg></div>
+            <h3 data-i18n="services.inspectionTitle">Inspection & garantie</h3>
+            <p data-i18n="services.inspectionText">Chaque véhicule passe un contrôle rigoureux. Historique et état vous sont présentés sans détour.</p>
+            <span class="service-card__link"><span data-i18n="services.included">Inclus avec votre achat</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-card__number">02</span>
+            <div class="service-card__icon"><svg aria-hidden="true"><use href="#icon-wallet"></use></svg></div>
+            <h3 data-i18n="services.financeTitle">Financement adapté</h3>
+            <p data-i18n="services.financeText">Nous vous orientons vers les solutions de financement disponibles selon votre profil et votre projet.</p>
+            <span class="service-card__link"><span data-i18n="services.study">Étude personnalisée</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-card__number">03</span>
+            <div class="service-card__icon"><svg aria-hidden="true"><use href="#icon-key"></use></svg></div>
+            <h3 data-i18n="services.tradeTitle">Reprise de votre véhicule</h3>
+            <p data-i18n="services.tradeText">Obtenez une estimation juste et utilisez la valeur de votre voiture pour votre prochaine acquisition.</p>
+            <span class="service-card__link"><span data-i18n="services.estimate">Estimation offerte</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-card__number">04</span>
+            <div class="service-card__icon"><svg aria-hidden="true"><use href="#icon-truck"></use></svg></div>
+            <h3 data-i18n="services.deliveryTitle">Démarches & livraison</h3>
+            <p data-i18n="services.deliveryText">Dossier administratif accompagné et livraison possible partout en Algérie, en toute sérénité.</p>
+            <span class="service-card__link"><span data-i18n="services.everywhere">Partout en Algérie</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="trade-banner" id="reprise" aria-labelledby="trade-title">
+      <div class="trade-banner__media" aria-hidden="true"></div>
+      <div class="trade-banner__overlay" aria-hidden="true"></div>
+      <div class="container trade-banner__inner">
+        <div class="trade-banner__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="trade.eyebrow">Reprise automobile</span></p>
+          <h2 id="trade-title" data-i18n-html="trade.title">Vous vendez votre voiture ?<br><em>Parlons-en.</em></h2>
+          <p data-i18n="trade.text">Envoyez-nous les informations de votre véhicule. Notre équipe vous répond avec une première estimation.</p>
+          <a class="btn btn--accent js-whatsapp" href="#" data-message="trade">
+            <span data-i18n="trade.cta">Demander une estimation</span>
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </a>
+        </div>
+        <div class="trade-banner__steps reveal">
+          <div><strong>01</strong><span data-i18n="trade.step1">Envoyez les photos</span></div>
+          <div><strong>02</strong><span data-i18n="trade.step2">Recevez l'estimation</span></div>
+          <div><strong>03</strong><span data-i18n="trade.step3">Finalisez au showroom</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="galerie" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span><span data-i18n="gallery.eyebrow">Dans les coulisses</span></p>
+            <h2 id="gallery-title" data-i18n-html="gallery.title">Entrez dans<br><em>l'univers NOVA.</em></h2>
+          </div>
+          <p data-i18n="gallery.description">Du showroom à la remise des clés, chaque détail compte pour rendre votre expérience mémorable.</p>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid">
+          <button class="gallery-item gallery-item--wide" type="button" data-gallery-index="0" aria-label="Agrandir la photo du showroom">
+            <img src="assets/images/gallery-showroom-01.webp" alt="Showroom automobile moderne avec véhicules sportifs" loading="lazy" width="500" height="313" data-alt-fr="Showroom automobile moderne avec véhicules sportifs" data-alt-ar="صالة عرض سيارات عصرية تضم سيارات رياضية">
+            <span class="gallery-item__shade"></span>
+            <span class="gallery-item__caption"><small data-i18n="gallery.labelShowroom">Notre espace</small><strong data-i18n="gallery.caption1">Le showroom</strong></span>
+            <span class="gallery-item__zoom"><svg aria-hidden="true"><use href="#icon-plus"></use></svg></span>
+          </button>
+          <button class="gallery-item gallery-item--tall" type="button" data-gallery-index="1" aria-label="Agrandir la photo de notre sélection">
+            <img src="assets/images/gallery-showroom-02.webp" alt="Voiture premium blanche exposée dans le showroom" loading="lazy" width="500" height="653" data-alt-fr="Voiture premium blanche exposée dans le showroom" data-alt-ar="سيارة فاخرة بيضاء معروضة داخل الصالة">
+            <span class="gallery-item__shade"></span>
+            <span class="gallery-item__caption"><small data-i18n="gallery.labelSelection">Sélection</small><strong data-i18n="gallery.caption2">Modèles premium</strong></span>
+            <span class="gallery-item__zoom"><svg aria-hidden="true"><use href="#icon-plus"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-gallery-index="2" aria-label="Agrandir la photo des véhicules disponibles">
+            <img src="assets/images/gallery-showroom-03.webp" alt="Plusieurs véhicules récents alignés dans un garage lumineux" loading="lazy" width="500" height="334" data-alt-fr="Plusieurs véhicules récents alignés dans un garage lumineux" data-alt-ar="مجموعة سيارات حديثة مصطفّة في مرآب مضيء">
+            <span class="gallery-item__shade"></span>
+            <span class="gallery-item__caption"><small data-i18n="gallery.labelStock">En stock</small><strong data-i18n="gallery.caption3">Prêts à partir</strong></span>
+            <span class="gallery-item__zoom"><svg aria-hidden="true"><use href="#icon-plus"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-gallery-index="3" aria-label="Agrandir la photo d'un détail automobile">
+            <img src="assets/images/gallery-detail-01.webp" alt="Détail de la calandre d'une berline grise" loading="lazy" width="500" height="700" data-alt-fr="Détail de la calandre d'une berline grise" data-alt-ar="تفاصيل الواجهة الأمامية لسيارة رمادية">
+            <span class="gallery-item__shade"></span>
+            <span class="gallery-item__caption"><small data-i18n="gallery.labelDetail">Contrôle</small><strong data-i18n="gallery.caption4">Le souci du détail</strong></span>
+            <span class="gallery-item__zoom"><svg aria-hidden="true"><use href="#icon-plus"></use></svg></span>
+          </button>
+          <button class="gallery-item gallery-item--wide" type="button" data-gallery-index="4" aria-label="Agrandir la photo d'un véhicule noir">
+            <img src="assets/images/gallery-detail-02.webp" alt="Reflets sur la carrosserie noire d'un véhicule premium" loading="lazy" width="500" height="750" data-alt-fr="Reflets sur la carrosserie noire d'un véhicule premium" data-alt-ar="انعكاسات على هيكل سيارة فاخرة سوداء">
+            <span class="gallery-item__shade"></span>
+            <span class="gallery-item__caption"><small data-i18n="gallery.labelPreparation">Préparation</small><strong data-i18n="gallery.caption5">Finition impeccable</strong></span>
+            <span class="gallery-item__zoom"><svg aria-hidden="true"><use href="#icon-plus"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-gallery-index="5" aria-label="Agrandir la photo d'une livraison client">
+            <img src="assets/images/gallery-delivery-01.webp" alt="Véhicule noir prêt pour la remise des clés" loading="lazy" width="500" height="750" data-alt-fr="Véhicule noir prêt pour la remise des clés" data-alt-ar="سيارة سوداء جاهزة لتسليم المفاتيح">
+            <span class="gallery-item__shade"></span>
+            <span class="gallery-item__caption"><small data-i18n="gallery.labelDelivery">Livraison</small><strong data-i18n="gallery.caption6">Le grand moment</strong></span>
+            <span class="gallery-item__zoom"><svg aria-hidden="true"><use href="#icon-plus"></use></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="avis" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews__top reveal">
+          <div class="section-heading section-heading--light">
+            <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="reviews.eyebrow">Ils nous ont fait confiance</span></p>
+            <h2 id="reviews-title" data-i18n-html="reviews.title">La confiance se gagne.<br><em>Un client à la fois.</em></h2>
+          </div>
+          <div class="rating-summary">
+            <strong>4.9</strong>
+            <div>
+              <div class="stars" aria-label="5 étoiles">★★★★★</div>
+              <span data-i18n="reviews.basedOn">Basé sur 86 avis vérifiés</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-slider reveal">
+          <div class="review-track" id="reviewTrack">
+            <article class="review-card">
+              <div class="review-card__quote" aria-hidden="true">“</div>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <blockquote data-i18n="reviews.review1">Une équipe sérieuse et transparente. J'ai reçu toutes les informations avant de me déplacer et la voiture était exactement comme présentée.</blockquote>
+              <footer><span class="avatar">SB</span><div><strong>Samir B.</strong><small data-i18n="reviews.city1">Blida · Achat SUV</small></div><span class="verified" data-i18n="reviews.verified">✓ Vérifié</span></footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__quote" aria-hidden="true">“</div>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <blockquote data-i18n="reviews.review2">Très belle expérience, de la première discussion sur WhatsApp jusqu'à la livraison. Les démarches ont été rapides et bien expliquées.</blockquote>
+              <footer><span class="avatar">AK</span><div><strong>Amel K.</strong><small data-i18n="reviews.city2">Alger · Achat berline</small></div><span class="verified" data-i18n="reviews.verified">✓ Vérifié</span></footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__quote" aria-hidden="true">“</div>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <blockquote data-i18n="reviews.review3">Estimation correcte pour mon ancien véhicule, reprise simple et excellent suivi. Je recommande NOVA AUTO sans hésiter.</blockquote>
+              <footer><span class="avatar">YR</span><div><strong>Yacine R.</strong><small data-i18n="reviews.city3">Médéa · Reprise & achat</small></div><span class="verified" data-i18n="reviews.verified">✓ Vérifié</span></footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__quote" aria-hidden="true">“</div>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <blockquote data-i18n="reviews.review4">J'ai apprécié la disponibilité du conseiller et la clarté des documents. Livraison à Oran dans les délais annoncés.</blockquote>
+              <footer><span class="avatar">NM</span><div><strong>Nadia M.</strong><small data-i18n="reviews.city4">Oran · Livraison</small></div><span class="verified" data-i18n="reviews.verified">✓ Vérifié</span></footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__quote" aria-hidden="true">“</div>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <blockquote data-i18n="reviews.review5">Véhicule impeccable, prix annoncé respecté et équipe professionnelle. Une adresse que je garde pour mon prochain achat.</blockquote>
+              <footer><span class="avatar">KA</span><div><strong>Karim A.</strong><small data-i18n="reviews.city5">Sétif · Achat premium</small></div><span class="verified" data-i18n="reviews.verified">✓ Vérifié</span></footer>
+            </article>
+          </div>
+          <div class="slider-controls">
+            <button id="reviewPrev" type="button" aria-label="Avis précédent"><svg aria-hidden="true"><use href="#icon-chevron"></use></svg></button>
+            <div class="slider-dots" id="reviewDots" aria-hidden="true"><i class="is-active"></i><i></i><i></i><i></i><i></i></div>
+            <button id="reviewNext" type="button" aria-label="Avis suivant"><svg aria-hidden="true"><use href="#icon-chevron"></use></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span><span data-i18n="contact.eyebrow">Venez nous rencontrer</span></p>
+            <h2 id="contact-title" data-i18n-html="contact.title">Votre prochaine visite<br><em>commence ici.</em></h2>
+          </div>
+          <p data-i18n="contact.description">Passez au showroom, appelez-nous ou écrivez-nous sur WhatsApp. Notre équipe vous répond avec plaisir.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="map-card reveal">
+            <iframe
+              src="https://www.google.com/maps?q=Route%20de%20Chrea%2C%20Blida%2C%20Algeria&output=embed"
+              width="600"
+              height="450"
+              style="border:0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation de NOVA AUTO à Blida"
+              id="mapFrame">
+            </iframe>
+            <a class="map-card__route" href="https://www.google.com/maps/search/?api=1&query=Route+de+Chrea+Blida+Algeria" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#icon-pin"></use></svg>
+              <span data-i18n="contact.directions">Obtenir l'itinéraire</span>
+              <svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+            </a>
+          </div>
+
+          <div class="contact-panel reveal">
+            <div class="contact-panel__header">
+              <div>
+                <span data-i18n="contact.showroom">Showroom NOVA AUTO</span>
+                <h3 data-i18n="contact.addressShort">Route de Chréa, Blida</h3>
+              </div>
+              <div class="opening-badge opening-badge--large" id="openingBadgeContact">
+                <span class="opening-badge__dot" aria-hidden="true"></span>
+                <span id="openingTextContact">Vérification…</span>
+              </div>
+            </div>
+
+            <div class="contact-list">
+              <a href="tel:+213550000000" class="contact-line">
+                <span class="contact-line__icon"><svg aria-hidden="true"><use href="#icon-phone"></use></svg></span>
+                <span><small data-i18n="contact.phone">Téléphone</small><strong dir="ltr">+213 (0) 550 00 00 00</strong></span>
+                <svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+              </a>
+              <a href="#" class="contact-line js-whatsapp" data-message="general">
+                <span class="contact-line__icon contact-line__icon--whatsapp"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg></span>
+                <span><small>WhatsApp</small><strong data-i18n="contact.whatsappResponse">Réponse rapide</strong></span>
+                <svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+              </a>
+            </div>
+
+            <div class="hours">
+              <div class="hours__title"><svg aria-hidden="true"><use href="#icon-clock"></use></svg><h4 data-i18n="contact.hours">Horaires d'ouverture</h4></div>
+              <div class="hours__row"><span data-i18n="contact.sunThu">Dimanche — Jeudi</span><strong dir="ltr">09:00 — 18:30</strong></div>
+              <div class="hours__row"><span data-i18n="contact.saturday">Samedi</span><strong dir="ltr">10:00 — 17:00</strong></div>
+              <div class="hours__row hours__row--closed"><span data-i18n="contact.friday">Vendredi</span><strong data-i18n="contact.closed">Fermé</strong></div>
+            </div>
+
+            <a class="btn btn--dark btn--full js-whatsapp" href="#" data-message="appointment">
+              <svg aria-hidden="true"><use href="#icon-calendar"></use></svg>
+              <span data-i18n="contact.appointment">Prendre rendez-vous</span>
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-label="Contact rapide">
+      <div class="container cta-band__inner reveal">
+        <div>
+          <span data-i18n="cta.eyebrow">Une question sur un modèle ?</span>
+          <h2 data-i18n="cta.title">Notre équipe vous répond sur WhatsApp.</h2>
+        </div>
+        <a class="btn btn--light js-whatsapp" href="#" data-message="general">
+          <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span data-i18n="cta.button">Démarrer la discussion</span>
+          <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__main">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#accueil" aria-label="NOVA AUTO — Accueil">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 46 46"><path d="M8 33 18.8 10 25 23.2 30.4 10 39 33h-7.2l-2.1-5.6-4.5 10.1-6.4-13.2-4.1 8.7Z"/></svg>
+          </span>
+          <span class="brand__text">NOVA <strong>AUTO</strong></span>
+        </a>
+        <p data-i18n="footer.tagline">L'automobile en toute confiance. Une sélection premium et un accompagnement humain, à Blida et partout en Algérie.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg aria-hidden="true"><use href="#icon-facebook"></use></svg></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg aria-hidden="true"><use href="#icon-tiktok"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="footer__column">
+        <h3 data-i18n="footer.navigation">Navigation</h3>
+        <a href="#vehicules" data-i18n="nav.vehicles">Véhicules</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#galerie" data-i18n="nav.gallery">Galerie</a>
+        <a href="#avis" data-i18n="nav.reviews">Avis clients</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+
+      <div class="footer__column">
+        <h3 data-i18n="footer.services">Services</h3>
+        <a href="#services" data-i18n="footer.buy">Achat de véhicule</a>
+        <a href="#reprise" data-i18n="footer.trade">Reprise automobile</a>
+        <a href="#services" data-i18n="footer.finance">Financement</a>
+        <a href="#services" data-i18n="footer.delivery">Livraison nationale</a>
+        <a href="#services" data-i18n="footer.warranty">Garantie & suivi</a>
+      </div>
+
+      <div class="footer__column footer__column--contact">
+        <h3 data-i18n="footer.findUs">Nous trouver</h3>
+        <p data-i18n-html="footer.address">Route de Chréa<br>Blida 09000, Algérie</p>
+        <a dir="ltr" href="tel:+213550000000">+213 (0) 550 00 00 00</a>
+        <a href="mailto:contact@nova-auto.dz">contact@nova-auto.dz</a>
+      </div>
+    </div>
+
+    <div class="container footer__legal-info">
+      <p><strong data-i18n="footer.company">NOVA AUTO EURL</strong> · RC : 09/00-1234567 B 21 · NIF : 002109123456789 · NIS : 002109010012345</p>
+      <p data-i18n="footer.legalNotice">Informations légales à remplacer par les données officielles de votre entreprise.</p>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="currentYear">2026</span> NOVA AUTO. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+      <div>
+        <button type="button" id="legalButton" data-i18n="footer.legal">Mentions légales</button>
+        <span>·</span>
+        <button type="button" id="privacyButton" data-i18n="footer.privacy">Confidentialité</button>
+      </div>
+      <a href="#accueil" class="back-to-top" aria-label="Retour en haut"><span data-i18n="footer.backTop">Retour en haut</span><svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg></a>
+    </div>
+  </footer>
+
+  <!-- Panier latéral -->
+  <div class="page-overlay" id="pageOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="cart-drawer__header">
+      <div>
+        <span data-i18n="cart.eyebrow">Votre sélection</span>
+        <h2 id="cartTitle" data-i18n="cart.title">Panier</h2>
+      </div>
+      <button class="icon-button" id="cartClose" type="button" aria-label="Fermer le panier">
+        <svg aria-hidden="true"><use href="#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="cart-drawer__body" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty">
+      <div class="cart-empty__icon"><svg aria-hidden="true"><use href="#icon-cart"></use></svg></div>
+      <h3 data-i18n="cart.emptyTitle">Votre panier est vide</h3>
+      <p data-i18n="cart.emptyText">Ajoutez les véhicules qui vous intéressent pour demander une offre groupée.</p>
+      <button class="btn btn--dark btn--full" id="cartExplore" type="button"><span data-i18n="cart.explore">Explorer les véhicules</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" hidden>
+      <div class="cart-total"><span data-i18n="cart.estimatedTotal">Total indicatif</span><strong id="cartTotal">0 DA</strong></div>
+      <p data-i18n="cart.disclaimer">Le prix final et la disponibilité seront confirmés par notre conseiller.</p>
+      <button class="btn btn--whatsapp btn--full" id="checkoutWhatsApp" type="button">
+        <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+        <span data-i18n="cart.orderWhatsapp">Commander via WhatsApp</span>
+        <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+      </button>
+      <button class="cart-clear" id="cartClear" type="button" data-i18n="cart.clear">Vider le panier</button>
+    </div>
+  </aside>
+
+  <!-- Lightbox galerie -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Galerie photo">
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Fermer la galerie"><svg aria-hidden="true"><use href="#icon-x"></use></svg></button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="Photo précédente"><svg aria-hidden="true"><use href="#icon-chevron"></use></svg></button>
+    <figure>
+      <img id="lightboxImage" src="assets/images/gallery-showroom-01.webp" alt="">
+      <figcaption><span id="lightboxCounter">1 / 6</span><strong id="lightboxCaption">Le showroom</strong></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="Photo suivante"><svg aria-hidden="true"><use href="#icon-chevron"></use></svg></button>
+  </div>
+
+  <!-- Mentions légales / confidentialité -->
+  <dialog class="legal-dialog" id="legalDialog">
+    <div class="legal-dialog__header">
+      <div><span>NOVA AUTO</span><h2 id="legalDialogTitle" data-i18n="legal.title">Mentions légales</h2></div>
+      <button class="icon-button" id="legalClose" type="button" aria-label="Fermer"><svg aria-hidden="true"><use href="#icon-x"></use></svg></button>
+    </div>
+    <div class="legal-dialog__content" id="legalContent">
+      <section><h3 data-i18n="legal.publisherTitle">Éditeur du site</h3><p data-i18n="legal.publisherText">NOVA AUTO EURL — Route de Chréa, Blida 09000, Algérie. RC, NIF et NIS sont indiqués dans le pied de page.</p></section>
+      <section><h3 data-i18n="legal.hostTitle">Hébergement</h3><p data-i18n="legal.hostText">Site statique hébergé par GitHub Pages. GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p></section>
+      <section><h3 data-i18n="legal.dataTitle">Données personnelles</h3><p data-i18n="legal.dataText">Ce site n'envoie aucune donnée vers une base de données. Le panier est enregistré uniquement dans votre navigateur. Toute conversation WhatsApp est soumise aux règles de confidentialité de WhatsApp.</p></section>
+      <section><h3 data-i18n="legal.imagesTitle">Contenus et images</h3><p data-i18n="legal.imagesText">Les textes, prix, véhicules et coordonnées présentés sont des contenus de démonstration à remplacer avant publication.</p></section>
+    </div>
+  </dialog>
+
+  <a class="floating-whatsapp js-whatsapp" href="#" data-message="general" aria-label="Nous contacter sur WhatsApp">
+    <span class="floating-whatsapp__pulse" aria-hidden="true"></span>
+    <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+    <span class="floating-whatsapp__text" data-i18n="floatingWhatsapp">Besoin d'aide ?</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast__icon">✓</span><span id="toastText">Ajouté au panier</span>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

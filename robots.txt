@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Remplacez cette URL après publication :
+# Sitemap: https://votre-utilisateur.github.io/votre-depot/sitemap.xml
